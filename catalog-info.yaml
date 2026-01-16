@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    github.com/project-slug: mdt-crm-internal/mlife-terraform-logging-elasticcloud-clusters
+    backstage.io/source-template: template:default/terraform-tenant-repository
+  description: Terraform tenant repo for managing resources for mlife-logging
+  name: mlife-terraform-logging-elasticcloud-clusters
+  title: mlife-terraform-logging-elasticcloud-clusters
+spec:
+  lifecycle: production
+  owner: group:mdt-crm-internal/mlife-logging
+  system: system:default/mlife-logging
+  type: mlife-terraform-tenant-repo
